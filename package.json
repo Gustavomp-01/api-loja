@@ -1,0 +1,25 @@
+{
+  "name": "api-loja",
+  "version": "1.0.0",
+  "description": "Projeto de API para uma loja virtual",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gustavomp-01/api-loja.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Gustavomp-01/api-loja/issues"
+  },
+  "homepage": "https://github.com/Gustavomp-01/api-loja#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

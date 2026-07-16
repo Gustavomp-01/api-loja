@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "nome": "Picanha na Brasa",
+        "Descricao": "Picanha suculenta, grelhada na brasaa. Acompanha arroz, farofa e vinagrete.",
+        "fotos": [
+            "https://images.pexels.com/photos/19781597/pexels-photo-19781597.jpeg?_gl=1*6tnswi*_ga*NjU0MDU4MzAwLjE3ODQxNjA4NDY.*_ga_8JE65Q40S6*czE3ODQxNjA4NDYkbzEkZzEkdDE3ODQxNjA5MzIkajU5JGwwJGgw",
+            "https://images.pexels.com/photos/36630821/pexels-photo-36630821.jpeg?_gl=1*15js4k6*_ga*NjU0MDU4MzAwLjE3ODQxNjA4NDY.*_ga_8JE65Q40S6*czE3ODQxNjA4NDYkbzEkZzEkdDE3ODQxNjEwOTMkajE2JGwwJGgw",
+            "https://images.pexels.com/photos/14515101/pexels-photo-14515101.jpeg?_gl=1*to1msv*_ga*NjU0MDU4MzAwLjE3ODQxNjA4NDY.*_ga_8JE65Q40S6*czE3ODQxNjA4NDYkbzEkZzEkdDE3ODQxNjExNTckajU2JGwwJGgw"
+        ],
+        "preco": 58,
+        "categoria": "Comida",
+        "disponivel": true,
+        "createdAt": "2026-07-15"
+    }
+]       
